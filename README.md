@@ -39,5 +39,9 @@ In RViz2:
 URDF, RViz2, ROS 2 publishers, launch files and basic inverse kinematics.
 
 ## Video
-[Watch the demo video](arm-simulation.mp4)
+
+
+Uploading arm-simulation.mp4…
+
+
 
