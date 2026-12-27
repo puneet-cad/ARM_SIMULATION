@@ -38,6 +38,6 @@ In RViz2:
 ## What I learned
 URDF, RViz2, ROS 2 publishers, launch files and basic inverse kinematics.
 
-##Video
-arm-simulation.mp4
+## Video
+[Watch the demo video](arm-simulation.mp4)
 
