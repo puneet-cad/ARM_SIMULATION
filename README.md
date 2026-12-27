@@ -41,7 +41,11 @@ URDF, RViz2, ROS 2 publishers, launch files and basic inverse kinematics.
 ## Video
 
 
-Uploading arm-simulation.mp4…
+https://github.com/user-attachments/assets/29fbe8db-9ac8-49f7-ac72-6c791c009c01
+
+
+
+
 
 
 
